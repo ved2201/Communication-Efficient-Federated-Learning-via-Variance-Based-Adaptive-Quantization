@@ -150,7 +150,7 @@ text
   author = {Vedant},
   title  = {FedAdam-Q: Quantized Federated Adam for Edge Devices},
   year   = {2026},
-  url    = {https://github.com/<your-username>/fedadam-q}
+  url    = {https://github.com/<ved2201>/Communication-Efficient-Federated-Learning-via-Variance-Based-Adaptive-Quantization}
 }
 ```
 
